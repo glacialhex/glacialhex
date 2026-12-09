@@ -10,7 +10,7 @@ Founder and engineer at [Glacialhex](https://glacialhex.com).
 **Embedded**&ensp;ESP32, Keil, PlatformIO, Arduino, C++, MQTT, BLE provisioning, I²C sensors<br>
 **SoC**&ensp;Vivado, QuestaSim<br>
 **PCB**&ensp;Altium Designer, KiCad, SKiDL<br>
-**Fabrication**&ensp;Fusion 360 API, Klipper/Moonraker, Bambu Lab, OrcaSlicer, Blender, FDM production
+**Fabrication**&ensp;Fusion 360 API, Klipper/Moonraker, Bambu Lab,FDM production
 
 **[Oxford-IIIT Pet](https://github.com/glacialhex/cse480-oxford-pets)**&ensp;37 breeds, 90.2% top-1 from frozen Swin-T features and a from-scratch K-NN<br>
 **[Interior style](https://github.com/glacialhex/scene-style-classification)**&ensp;17 classes, 11-checkpoint ensemble of ConvNeXt, Swin, DeiT3 and CLIP-ViT<br>
